@@ -9,7 +9,7 @@ const reducer = (state, action) => {
     case 'DECREMENT':
       return { ...state, count: state.count - 1 };
     default:
-      throw new Error
+      throw new Error();
   }
 };
 //-------------------
